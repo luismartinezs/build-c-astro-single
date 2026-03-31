@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+bun.lock
+
+# Build output
+dist/
+.astro/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logfile
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Tooling
+.claude/
+.playwright-mcp/
+
+# Uploads / temp
+uploads/
+*.tmp
